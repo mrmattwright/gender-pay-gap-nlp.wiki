@@ -6,3 +6,4 @@ Welcome to the gender-pay-gap-nlp wiki!
 - Use Word Mover's distance to find similar documents 
 
 ## In Progress
+- doc2vec
